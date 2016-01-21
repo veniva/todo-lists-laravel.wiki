@@ -6,6 +6,6 @@ To install:
 5. Visit the public folder of the application via the browser and make a new registration to start using the application.
 6. Create new Todo Lists on the left column, and then create tasks within it.  
   
-Visit demo at: http://todo.php-programming.net
+Visit demo at: http://todo.php-programming.net  
 User email:  demo@example.com  
 Password: Demo1234
